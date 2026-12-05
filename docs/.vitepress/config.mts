@@ -550,6 +550,11 @@ function sidebarMain(): SidebarItemWithBadge[] {
             {
               text: "Atlas",
               link: "studio/knowledge/atlas.md"
+            },
+            {
+              text: "Findings",
+              link: "studio/knowledge/findings.md",
+              badge: "new"
             }
           ]
         },
