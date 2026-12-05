@@ -32,6 +32,8 @@ Operators who already know the craft will love Studio as an IDE for hacking:
 - [Editor](/studio/interface/layouts#the-three-layouts) layout, [trace speed](/studio/interface/composer#quick-settings) set to Machine, [Candid](/studio/behavior/personas#writing-one) persona. Be faster, better.
 - [Rooms](/studio/interface/rooms) for multiple parallel sessions in the same engagement
 - [Kill chain](/studio/behavior/kill-chains) for continuity across the engagement
+- [Findings and reports](/studio/knowledge/findings) when you need durable observations and a deliverable
+- Campaigns and project memory on the [project page](/studio/interface/projects#project-page) for handoff across sessions
 - The harness and MCPs you taught it: relevance that survives past the first prompt
 
 ## Plans <Badge type="pro"/><Badge type="team"/><Badge type="enterprise"/>
