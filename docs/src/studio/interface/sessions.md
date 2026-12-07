@@ -43,7 +43,7 @@ Under **In this project**, rows are ordered by how much was said, busiest first.
 
 Rename, pin, export, or delete from the row. Export builds a recording or a Markdown transcript of that session. Delete removes that session and its history from the container.
 
-Untitled sessions take a short title from the first message you send (a few words, capitalised). You can rename afterwards.
+A new session is indexed as soon as you send the first message, with a provisional **New** title, so it stays visible in the rail without pinning. Untitled sessions then take a short title from that first message (a few words, capitalised). You can rename afterwards.
 
 The row shows the same fields as Default. A dimmed control is following the default. Changing it writes that field onto this session only. **Attached container** is shown locked: it was fixed when the session was created.
 

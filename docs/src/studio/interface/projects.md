@@ -1,6 +1,6 @@
 # Projects
 
-A project is one engagement. It holds the containers you work in and everything produced along the way: sessions, kill chains, project rules, skills, hooks. One project is active at a time; switching swaps the whole cockpit.
+A project is one engagement. It holds the containers you work in and everything produced along the way: sessions, kill chains, findings, campaigns, project memory, project rules, skills and hooks. One project is active at a time; switching swaps the whole cockpit.
 
 Community users can create up to **2** projects and **3** sessions per project. 
 
@@ -8,9 +8,22 @@ Pro and above are unlimited <Badge type="pro"/><Badge type="team"/><Badge type="
 
 | Feature | Description |
 | ------- | ----------- |
-| What a project scopes | Sessions, [kill chains](/studio/behavior/kill-chains), project [rules](/studio/knowledge/rules), [skills](/studio/knowledge/skills), [hooks](/studio/knowledge/hooks), ... |
+| What a project scopes | Sessions, [kill chains](/studio/behavior/kill-chains), [findings](/studio/knowledge/findings), campaigns, project memory, project [rules](/studio/knowledge/rules), [skills](/studio/knowledge/skills), [hooks](/studio/knowledge/hooks), ... |
+| [Project page](#project-page) | Overview counts, workstation, folders, memory and campaigns |
 | [Containers](#containers) | Storage container, attached container, and the rest of the list |
 | [Host paths and files](#host-paths-and-files) | Workspace, linked folders, drag and drop. Index on host, engagement data in the container |
+
+## Project page
+
+Open Settings → **Projects**, then a project. The page is one scrollable surface:
+
+| Block | What you see |
+| ----- | ------------ |
+| Overview | Sessions (count and message total), findings by severity when enabled, kill chains, and harness assets (skills, rules, agents). Each row jumps to the matching Settings page or editor. |
+| Workstation | Linked containers and which one is primary. |
+| Container folders | Folders from the container shown in the Explorer. |
+| Project memory | Short notes for later sessions ([below](#project-memory)). |
+| Campaigns | Resume and attention for open campaigns ([below](#campaigns)). Beta. |
 
 ## Containers
 
@@ -32,8 +45,37 @@ A badge on each root says where it lives: **C** for a container root, **H** for 
 
 **Drag and drop** files between containers and the host. A move between a folder served from the host and one served through `docker exec` is refused. Copy that item instead.
 
-Project index (name, id, container list) under `~/.exegol-studio/` on the host.
+Project index (name, id, container list) under `~/.exegol-studio/` on the host. When the wrapper uses `EXEGOL_HOME`, Studio follows that configuration directory for wrapper-owned paths the same way the CLI does.
 
-Client findings and command history stay in the container.
+Client findings evidence you share into the container, command history and session transcripts stay with the project container. Private findings and project memory stay on the host.
 
 See [wrapper workspace](/wrapper/#workspace).
+
+## Project memory
+
+On the project page, **Project memory** keeps short notes for future sessions: decisions, corrections, preferences and open questions.
+
+| Mode | What sessions may do |
+| ---- | -------------------- |
+| Off | No recall and no save. |
+| Read shared notes | Search shared notes only. |
+| Read and propose notes for review | Search, and save private proposals you review later. |
+| Read and save shared notes automatically | Search and save shared notes while working. |
+
+Notes start shareable with the project's sessions unless you mark them private. **Share with project AI** / **Make private** changes access later. Checkpoint drafts from a campaign can become memory notes; they start private and keep a link to the source checkpoint.
+
+Storage is on the host under `~/.exegol-studio/project-memory/`. Deleting the project removes its note store. Keep secrets out of notes; Studio rejects recognizable credential formats as a best-effort filter.
+
+## Campaigns <Badge type="new"/>
+
+Campaigns structure work across sessions: work items, checkpoints, linked sessions and findings, scope coverage and session activity. They are a **beta** feature and may still change.
+
+From the project page, **Manage** opens Campaigns. Resume and attention for open campaigns also appear on the project page.
+
+| Action | Effect |
+| ------ | ------ |
+| New / Edit | Title, scope, objective and status. Creating can copy work item titles from another campaign as a template. |
+| Archive / Restore | Archived campaigns are read-only until restored. |
+| Remove | Permanently deletes an **archived** campaign. Linked sessions and findings stay in the project. |
+
+Use checkpoints to hand off progress, draft memory notes from a checkpoint, and review findings or checkpoints since the last review mark.

@@ -70,7 +70,7 @@ The gear in the Studio header opens Settings. The nav is grouped:
 | **Providers**, **Model** | Who answers, and how |
 | **Harness**, **MCP**, **Atlas** | What the agent is given |
 | **Modes**, **Personas**, **Approvals** | How far the agent goes, how it talks, what it may do without asking |
-| **Kill chains** | The graph of the engagement |
+| **Kill chains**, **Findings** | Attack-path graphs, and findings / reports when enabled (both young features) |
 | **Support** | System check, a diagnostics report, and where to ask for help |
 
 Quick settings start from a default on **Sessions**. Each session then keeps its own copy, so two conversations can run at once with different models, modes, and approvals. See [Sessions](/studio/interface/sessions). While a run is in progress you can [steer it or queue the next message](/studio/interface/composer#while-the-agent-is-working).
@@ -81,7 +81,7 @@ Quick settings start from a default on **Sessions**. Each session then keeps its
 - Set defaults and per-session values on [Sessions](/studio/interface/sessions)
 - Choose your layout: [Layouts](/studio/interface/layouts#the-three-layouts) (Monitor, Editor, Chat), [Rooms](/studio/interface/rooms)
 - Use [Rooms](/studio/interface/rooms) to have multiple parallel sessions in the same engagement
-- Adapt the Knowledge: [skills](/studio/knowledge/skills), [rules](/studio/knowledge/rules), [agents](/studio/knowledge/agents), [hooks](/studio/knowledge/hooks), [briefs](/studio/knowledge/briefs), [MCPs](/studio/knowledge/mcp), [Atlas](/studio/knowledge/atlas)
+- Adapt the Knowledge: [skills](/studio/knowledge/skills), [rules](/studio/knowledge/rules), [agents](/studio/knowledge/agents), [hooks](/studio/knowledge/hooks), [briefs](/studio/knowledge/briefs), [MCPs](/studio/knowledge/mcp), [Atlas](/studio/knowledge/atlas), [findings](/studio/knowledge/findings)
 
 > [!DANGER] Before you point this at a client
 > Prompts, file contents, and command output go to your model provider. Confirm retention terms match the engagement, or use a [self-hosted provider](/studio/providers-models#self-hosted-providers)
